@@ -1,0 +1,733 @@
+{
+ "storyId": "dawud",
+ "voice": "TruthTeller",
+ "episodes": [
+  {
+   "ep": 1,
+   "title": "بني إسرائيل يطلبون ملكًا",
+   "audio": "ep1.mp3",
+   "durationSec": 133.96,
+   "images": [
+    "ep1_1.jpg",
+    "ep1_2.jpg",
+    "ep1_3.jpg",
+    "ep1_4.jpg",
+    "ep1_5.jpg",
+    "ep1_6.jpg",
+    "ep1_7.jpg",
+    "ep1_8.jpg",
+    "ep1_9.jpg",
+    "ep1_10.jpg"
+   ],
+   "paraStartSec": [
+    0.0,
+    46.96,
+    92.28
+   ],
+   "sceneStartSec": [
+    0.0,
+    13.4,
+    26.79,
+    40.19,
+    53.58,
+    66.98,
+    80.38,
+    93.77,
+    107.17,
+    120.56
+   ]
+  },
+  {
+   "ep": 2,
+   "title": "فتى يقتل جالوت",
+   "audio": "ep2.mp3",
+   "durationSec": 103.68,
+   "images": [
+    "ep2_1.jpg",
+    "ep2_2.jpg",
+    "ep2_3.jpg",
+    "ep2_4.jpg",
+    "ep2_5.jpg",
+    "ep2_6.jpg",
+    "ep2_7.jpg",
+    "ep2_8.jpg",
+    "ep2_9.jpg",
+    "ep2_10.jpg"
+   ],
+   "paraStartSec": [
+    0.0,
+    38.28,
+    69.96
+   ],
+   "sceneStartSec": [
+    0.0,
+    10.37,
+    20.74,
+    31.1,
+    41.47,
+    51.84,
+    62.21,
+    72.58,
+    82.94,
+    93.31
+   ]
+  },
+  {
+   "ep": 3,
+   "title": "الجبال والطير تسبّح معه والحديد يلين له",
+   "audio": "ep3.mp3",
+   "durationSec": 113.24,
+   "images": [
+    "ep3_1.jpg",
+    "ep3_2.jpg",
+    "ep3_3.jpg",
+    "ep3_4.jpg",
+    "ep3_5.jpg",
+    "ep3_6.jpg",
+    "ep3_7.jpg",
+    "ep3_8.jpg",
+    "ep3_9.jpg",
+    "ep3_10.jpg"
+   ],
+   "paraStartSec": [
+    0.0,
+    44.16,
+    88.36
+   ],
+   "sceneStartSec": [
+    0.0,
+    11.32,
+    22.65,
+    33.97,
+    45.3,
+    56.62,
+    67.94,
+    79.27,
+    90.59,
+    101.92
+   ]
+  },
+  {
+   "ep": 4,
+   "title": "عبادة داود وصيامه وقيامه",
+   "audio": "ep4.mp3",
+   "durationSec": 105.56,
+   "images": [
+    "ep4_1.jpg",
+    "ep4_2.jpg",
+    "ep4_3.jpg",
+    "ep4_4.jpg",
+    "ep4_5.jpg",
+    "ep4_6.jpg",
+    "ep4_7.jpg",
+    "ep4_8.jpg",
+    "ep4_9.jpg",
+    "ep4_10.jpg"
+   ],
+   "paraStartSec": [
+    0.0,
+    38.72,
+    76.88
+   ],
+   "sceneStartSec": [
+    0.0,
+    10.56,
+    21.11,
+    31.67,
+    42.22,
+    52.78,
+    63.34,
+    73.89,
+    84.45,
+    95.0
+   ]
+  },
+  {
+   "ep": 5,
+   "title": "الخصمان في المحراب ودرس العدل",
+   "audio": "ep5.mp3",
+   "durationSec": 122.2,
+   "images": [
+    "ep5_1.jpg",
+    "ep5_2.jpg",
+    "ep5_3.jpg",
+    "ep5_4.jpg",
+    "ep5_5.jpg",
+    "ep5_6.jpg",
+    "ep5_7.jpg",
+    "ep5_8.jpg",
+    "ep5_9.jpg",
+    "ep5_10.jpg"
+   ],
+   "paraStartSec": [
+    0.0,
+    50.32,
+    85.44
+   ],
+   "sceneStartSec": [
+    0.0,
+    12.22,
+    24.44,
+    36.66,
+    48.88,
+    61.1,
+    73.32,
+    85.54,
+    97.76,
+    109.98
+   ]
+  },
+  {
+   "ep": 6,
+   "title": "ملك داود ووصيته وخاتمته",
+   "audio": "ep6.mp3",
+   "durationSec": 103.68,
+   "images": [
+    "ep6_1.jpg",
+    "ep6_2.jpg",
+    "ep6_3.jpg",
+    "ep6_4.jpg",
+    "ep6_5.jpg",
+    "ep6_6.jpg",
+    "ep6_7.jpg",
+    "ep6_8.jpg",
+    "ep6_9.jpg",
+    "ep6_10.jpg"
+   ],
+   "paraStartSec": [
+    0.0,
+    38.28,
+    71.0
+   ],
+   "sceneStartSec": [
+    0.0,
+    10.37,
+    20.74,
+    31.1,
+    41.47,
+    51.84,
+    62.21,
+    72.58,
+    82.94,
+    93.31
+   ]
+  },
+  {
+   "ep": 7,
+   "title": "داود في القرآن: أوّاب ذو أيد وحكمة",
+   "audio": "ep7.mp3",
+   "durationSec": 108.64,
+   "images": [
+    "ep7_1.jpg",
+    "ep7_2.jpg",
+    "ep7_3.jpg",
+    "ep7_4.jpg",
+    "ep7_5.jpg",
+    "ep7_6.jpg",
+    "ep7_7.jpg",
+    "ep7_8.jpg",
+    "ep7_9.jpg",
+    "ep7_10.jpg"
+   ],
+   "paraStartSec": [
+    0.0,
+    41.16,
+    80.08
+   ],
+   "sceneStartSec": [
+    0.0,
+    10.86,
+    21.73,
+    32.59,
+    43.46,
+    54.32,
+    65.18,
+    76.05,
+    86.91,
+    97.78
+   ]
+  },
+  {
+   "ep": 8,
+   "title": "عدل داود ووصيته للحكام",
+   "audio": "ep8.mp3",
+   "durationSec": 110.52,
+   "images": [
+    "ep8_1.jpg",
+    "ep8_2.jpg",
+    "ep8_3.jpg",
+    "ep8_4.jpg",
+    "ep8_5.jpg",
+    "ep8_6.jpg",
+    "ep8_7.jpg",
+    "ep8_8.jpg",
+    "ep8_9.jpg",
+    "ep8_10.jpg"
+   ],
+   "paraStartSec": [
+    0.0,
+    39.48,
+    74.24
+   ],
+   "sceneStartSec": [
+    0.0,
+    11.05,
+    22.1,
+    33.16,
+    44.21,
+    55.26,
+    66.31,
+    77.36,
+    88.42,
+    99.47
+   ]
+  }
+ ],
+ "totalBytes": 20951938,
+ "version": 1,
+ "zipFile": "dawud.zip",
+ "files": [
+  {
+   "name": "ep1.mp3",
+   "bytes": 1072365,
+   "sha256": "6a35ee5e99af3d086ddbb83bb608f95f5538aaec4125585e57c7a61e04666593"
+  },
+  {
+   "name": "ep1_1.jpg",
+   "bytes": 182177,
+   "sha256": "5ab2e604abdb51c48fec3d1035dd8747477d2d88a6392b0a589fa0796eead1ff"
+  },
+  {
+   "name": "ep1_10.jpg",
+   "bytes": 173540,
+   "sha256": "7675b06039405a0deca9470feb9dc0407712d5176006f2129b7cf5b5ac4f7c15"
+  },
+  {
+   "name": "ep1_2.jpg",
+   "bytes": 181251,
+   "sha256": "dfdebd94822e5eba8f9ebbcaa0076e717a6d0e7ef1e3735fe51b027a4d5415c7"
+  },
+  {
+   "name": "ep1_3.jpg",
+   "bytes": 150401,
+   "sha256": "77f0bc61da2d09bb4bb9b842fd80f503eec2dd915197953b3e90ca2b83f378d9"
+  },
+  {
+   "name": "ep1_4.jpg",
+   "bytes": 180483,
+   "sha256": "fcc7e047cf3f6740538b5a775aa476a8eb6ff82fd12f6dec1b1c659abe8beed0"
+  },
+  {
+   "name": "ep1_5.jpg",
+   "bytes": 168733,
+   "sha256": "8ad9690bff327442142736efc5621717fc18203d97c8957b8b1965107286a78d"
+  },
+  {
+   "name": "ep1_6.jpg",
+   "bytes": 182857,
+   "sha256": "afb185de37b1d86f571f4069918599447baec0d6fee8f12081edae0a6d2c6652"
+  },
+  {
+   "name": "ep1_7.jpg",
+   "bytes": 184292,
+   "sha256": "de1e5f774415fa345fa958dba5db806b4e66131e2d29e2f34f883165a60c3c0a"
+  },
+  {
+   "name": "ep1_8.jpg",
+   "bytes": 177561,
+   "sha256": "9ece048cb4a41abbdda84f885764b90fbfdb310db72e83c0bdb1a605bf116902"
+  },
+  {
+   "name": "ep1_9.jpg",
+   "bytes": 183118,
+   "sha256": "155507621d87af21cba423912883977832cb86444aa3b8701853251dcd3c2504"
+  },
+  {
+   "name": "ep2.mp3",
+   "bytes": 830061,
+   "sha256": "21e1937088947a14cd8af28e1a9234cbbae6ee83df205498f233b2be27176102"
+  },
+  {
+   "name": "ep2_1.jpg",
+   "bytes": 179212,
+   "sha256": "153e83999e2d6e9d35ea826848d9df49d3b09d4954996181609cd4c8e691a590"
+  },
+  {
+   "name": "ep2_10.jpg",
+   "bytes": 165558,
+   "sha256": "17dcdcbbc7595a3eb74eb5bf10907833895f5807e2a8d6892506fa0d4650a226"
+  },
+  {
+   "name": "ep2_2.jpg",
+   "bytes": 184238,
+   "sha256": "04a2d000aaa02a101d24fb7bdaa0de2f5475659fb33e6c9a2d9c9d8a2f3d6731"
+  },
+  {
+   "name": "ep2_3.jpg",
+   "bytes": 183259,
+   "sha256": "0b99b52ff747c6c29524a325a52b91253b9daa1d7d2586a479934d816217ee13"
+  },
+  {
+   "name": "ep2_4.jpg",
+   "bytes": 172537,
+   "sha256": "65c9a369d26e233aa026eb7b9a068521cc7a14d1cf431579c628129db16d3ea4"
+  },
+  {
+   "name": "ep2_5.jpg",
+   "bytes": 179101,
+   "sha256": "240eeb7216f49ecbf5bd372cd43c380a1d0a55f4a54c75266a7b65e9589d23f8"
+  },
+  {
+   "name": "ep2_6.jpg",
+   "bytes": 168733,
+   "sha256": "5333a5ad8aba33ac294a12bca94d535c73421efd44ed673b0eba458b6596ac0f"
+  },
+  {
+   "name": "ep2_7.jpg",
+   "bytes": 172074,
+   "sha256": "9f5a7d321d6f62563d1bc52bfc7ad17a0f57da94be08a0a474dbd733c82969fe"
+  },
+  {
+   "name": "ep2_8.jpg",
+   "bytes": 171201,
+   "sha256": "d098f37a40ace0e12dd89ec934da22ccea4633043c5792169e1fc4ec7e9c6cc5"
+  },
+  {
+   "name": "ep2_9.jpg",
+   "bytes": 174691,
+   "sha256": "2405a2c848e4a270beb95a902bc30d1c1a8d10f50881e4ea5092dc48b128d982"
+  },
+  {
+   "name": "ep3.mp3",
+   "bytes": 906669,
+   "sha256": "3d61618799aa23d1db31571a5a7a2504ab1d949cd9a19ecb4762f74d9f0d2c3e"
+  },
+  {
+   "name": "ep3_1.jpg",
+   "bytes": 170073,
+   "sha256": "df37956d99f5842fa30fa1d1517313eba5ab53a7c27b29e6e420f271e829ca5e"
+  },
+  {
+   "name": "ep3_10.jpg",
+   "bytes": 183445,
+   "sha256": "d272c2a09920720e6b28788fe30fb417659a285db72cccf02e82aabb552265aa"
+  },
+  {
+   "name": "ep3_2.jpg",
+   "bytes": 177463,
+   "sha256": "65ef693870e36681bd41e1fc69815ae669f5e8c97ebf0828e8d1f46fa0120f56"
+  },
+  {
+   "name": "ep3_3.jpg",
+   "bytes": 184937,
+   "sha256": "1dba0c8877af3a80bcbbba974287f6b49a5f00436ba7319146774a166f58cc17"
+  },
+  {
+   "name": "ep3_4.jpg",
+   "bytes": 141423,
+   "sha256": "44b1f3ca5a440cd8143a944a10cbe48724a93dd022a1864b97476c48591edb4c"
+  },
+  {
+   "name": "ep3_5.jpg",
+   "bytes": 184455,
+   "sha256": "f3e05ff3283c57685b3bbad7b1d624c12895ba1195ef0aa7a632960209760b3d"
+  },
+  {
+   "name": "ep3_6.jpg",
+   "bytes": 180959,
+   "sha256": "b2f412da5df446b9bbc67a171207aace1d140432dbe659db7e381b7614b6ebe1"
+  },
+  {
+   "name": "ep3_7.jpg",
+   "bytes": 179506,
+   "sha256": "626d2138e7abead42fa3b2ff9be05c69f22834e7f781be899e9faaff1da6e918"
+  },
+  {
+   "name": "ep3_8.jpg",
+   "bytes": 181287,
+   "sha256": "eb94a33ca801651f44f324f756e584b2cd7d2bf3e46b4c2df59e4ca4f14d3f42"
+  },
+  {
+   "name": "ep3_9.jpg",
+   "bytes": 183959,
+   "sha256": "1501ca3203bc5fa22c161c26fb53cc9b682dbf30c9d185d6723ba3d8e4ab5df0"
+  },
+  {
+   "name": "ep4.mp3",
+   "bytes": 845229,
+   "sha256": "691bf0c781de05094b2465c9abe347471e96c79d0d2070221376baabdbe51fd3"
+  },
+  {
+   "name": "ep4_1.jpg",
+   "bytes": 158035,
+   "sha256": "74cd41e5e7d97f6758f3913b98703a337af110844b21bb1fc41dd5a8a1b9e518"
+  },
+  {
+   "name": "ep4_10.jpg",
+   "bytes": 166803,
+   "sha256": "a91e00e6ad3f8ce1fbbc98912556576517f5aa6660cb947471150c86d6519d78"
+  },
+  {
+   "name": "ep4_2.jpg",
+   "bytes": 158787,
+   "sha256": "c297cc866003fc4b5bed104c4207bc36a17580db83f9da56cf7ddd1d3b92d5b1"
+  },
+  {
+   "name": "ep4_3.jpg",
+   "bytes": 179428,
+   "sha256": "1f0ea00fcf27e441faa893eb51c9da4f6a2b2eca781e147ea6175af30006f013"
+  },
+  {
+   "name": "ep4_4.jpg",
+   "bytes": 142128,
+   "sha256": "8f368886925d44f78b054305c8c970ea568dea03edaa80eb9029100b7757e6c8"
+  },
+  {
+   "name": "ep4_5.jpg",
+   "bytes": 178085,
+   "sha256": "0f380e2f7d3a74ef115eb0376fd672e5d418cc5730b59454440c5b927d3e6244"
+  },
+  {
+   "name": "ep4_6.jpg",
+   "bytes": 184880,
+   "sha256": "470ffe39b86e5671e691af68df0591260a65eff2ae1aed13e8e51ef74537514a"
+  },
+  {
+   "name": "ep4_7.jpg",
+   "bytes": 171139,
+   "sha256": "0d578d397eec2a8aee1ad5d19e30efb5a93e84425f780708b6b0a21b4d9573a3"
+  },
+  {
+   "name": "ep4_8.jpg",
+   "bytes": 173943,
+   "sha256": "d0e8569b1969a49329514692184baa0412e537c32990efd374940822b61ae270"
+  },
+  {
+   "name": "ep4_9.jpg",
+   "bytes": 172495,
+   "sha256": "33efd6367973fc7666db3c674e08b66e17fb44c6963a73fed655dc769f943898"
+  },
+  {
+   "name": "ep5.mp3",
+   "bytes": 978285,
+   "sha256": "772673ef4d7178e07cc09300393ee6ebfc45b59f2b2de9e50429bb7b479abeef"
+  },
+  {
+   "name": "ep5_1.jpg",
+   "bytes": 157441,
+   "sha256": "5535475a4dec5263cc9f38d08a63726593f878cfcfcb03ef0d0813ca9993676b"
+  },
+  {
+   "name": "ep5_10.jpg",
+   "bytes": 175028,
+   "sha256": "93fd639bfeb084d6e36002746ec394e4822389d7e1108c0cdb2cd0465fb69bc4"
+  },
+  {
+   "name": "ep5_2.jpg",
+   "bytes": 137678,
+   "sha256": "ecbe3e133c17629315972d4478afa4bc1a70493049eecbd77a6201e360ffb76a"
+  },
+  {
+   "name": "ep5_3.jpg",
+   "bytes": 139693,
+   "sha256": "0eacda8e11f3b43973ed1e205be6038fe6e245b95d34c88545e95dd9faf34955"
+  },
+  {
+   "name": "ep5_4.jpg",
+   "bytes": 179350,
+   "sha256": "3f111e2d8e4656a68d3bb15563f9f26bd953f0654b1903cae904d2586f384ed8"
+  },
+  {
+   "name": "ep5_5.jpg",
+   "bytes": 176784,
+   "sha256": "1464bb13a7ddbb8ff58bba7cb3ece1b6720aa4e6f7b3d171895401b17c2f18e3"
+  },
+  {
+   "name": "ep5_6.jpg",
+   "bytes": 164291,
+   "sha256": "e169dd56966b9d6111b4c421b2a646e503d845a9996f23abe1320d71cf5ef9fb"
+  },
+  {
+   "name": "ep5_7.jpg",
+   "bytes": 149643,
+   "sha256": "5dd17b30e489b3b14b5f1ac889658c9d39fa8ad5438f342d4e83049669db6c01"
+  },
+  {
+   "name": "ep5_8.jpg",
+   "bytes": 148185,
+   "sha256": "a0cc1cb81fa2d4a42d9299e61ece97b946d10a10f3f20d93152aa5c6d6c1077c"
+  },
+  {
+   "name": "ep5_9.jpg",
+   "bytes": 172472,
+   "sha256": "35384ed48674695efa40a3f36034208cc6afa1c57fee98f12b72014ed977b063"
+  },
+  {
+   "name": "ep6.mp3",
+   "bytes": 830061,
+   "sha256": "20013b79beb5ee51f8846823fc89927494b964915f0ccab531b482624a07cca2"
+  },
+  {
+   "name": "ep6_1.jpg",
+   "bytes": 182715,
+   "sha256": "3fa84094671f20d6b2dd0e8c6fa212329cb822429823efa18bfa323764715ec0"
+  },
+  {
+   "name": "ep6_10.jpg",
+   "bytes": 172568,
+   "sha256": "a877cff573b7c0f74cb2999864985d0e8af14c0fa7c69959d6ab2a438121c445"
+  },
+  {
+   "name": "ep6_2.jpg",
+   "bytes": 143258,
+   "sha256": "6c42764e5087820d1fea238de64befd2eef455c08e342c375d5660ed754ba8c1"
+  },
+  {
+   "name": "ep6_3.jpg",
+   "bytes": 179084,
+   "sha256": "c1ed2e71adf93a1e973e567f4137567b577413fe8355261ac13480811c9f14e4"
+  },
+  {
+   "name": "ep6_4.jpg",
+   "bytes": 174873,
+   "sha256": "5e6201ef42bb52d4aba27581ff53a728b89561709f0b3dde22f661e460c23a15"
+  },
+  {
+   "name": "ep6_5.jpg",
+   "bytes": 169433,
+   "sha256": "439517982e9fefadb40c068f5e85b8461cd0ce7480d967ec89c34850a34e3ea7"
+  },
+  {
+   "name": "ep6_6.jpg",
+   "bytes": 184630,
+   "sha256": "91618b343db04b9ab1972242898619f5a5aa0da08ba4f95461e89bb0360b9836"
+  },
+  {
+   "name": "ep6_7.jpg",
+   "bytes": 169667,
+   "sha256": "49b93afd6d462c11da14011d9551ac9f0827aa1a94fdb9f95cea8bcd71d372ce"
+  },
+  {
+   "name": "ep6_8.jpg",
+   "bytes": 174666,
+   "sha256": "680e87b1fff5f0691390e29b918a9508e7c5beb8655b71159a26a8be67baefd7"
+  },
+  {
+   "name": "ep6_9.jpg",
+   "bytes": 176786,
+   "sha256": "e4ba8e03fec7125bd0316cb45635ce77e4b8d4eea779ed7300548961f75659bd"
+  },
+  {
+   "name": "ep7.mp3",
+   "bytes": 869805,
+   "sha256": "231c55d0ce7c6082636aae80805746451f4aed512c67269b89eae2dd6dc84358"
+  },
+  {
+   "name": "ep7_1.jpg",
+   "bytes": 146447,
+   "sha256": "4cb418cfdcdc6963e6b7f8b719c40bf2c5fda5b1bea44e5396467f03b2ba9981"
+  },
+  {
+   "name": "ep7_10.jpg",
+   "bytes": 172451,
+   "sha256": "e55f90a102fd37fea29328f6c2a9cdd2349e61c5acb94caa0c864870dbf88338"
+  },
+  {
+   "name": "ep7_2.jpg",
+   "bytes": 175424,
+   "sha256": "5b18f758f6e22335fc09a436a02aa5948d2526dada434646ae4fb7e5712466cc"
+  },
+  {
+   "name": "ep7_3.jpg",
+   "bytes": 174633,
+   "sha256": "a4764c92a16991f8953f8f6d04757f0be8ba2e3c743f6272b4be0a29c57d9b6e"
+  },
+  {
+   "name": "ep7_4.jpg",
+   "bytes": 179077,
+   "sha256": "418f0edb0643277b6adb095a2626688616533a94c29398598921ae2912dc0561"
+  },
+  {
+   "name": "ep7_5.jpg",
+   "bytes": 183519,
+   "sha256": "9f15a51e794bed2c262165285609ada459978459f08765ea67b8b3bc96069b39"
+  },
+  {
+   "name": "ep7_6.jpg",
+   "bytes": 158679,
+   "sha256": "db4f86f595bfa4728ffdd21cdd97a97cbef65c0c43e8826e2e06ec290fc1783a"
+  },
+  {
+   "name": "ep7_7.jpg",
+   "bytes": 162150,
+   "sha256": "8a26de4692d631c6395ad32a5835165edbd61c2c2c39260036429ff3c142094e"
+  },
+  {
+   "name": "ep7_8.jpg",
+   "bytes": 156337,
+   "sha256": "187947fce92abf596b7e7bf2caffbfa3a76688ca624683fbb48f4b48b8a3e36d"
+  },
+  {
+   "name": "ep7_9.jpg",
+   "bytes": 166638,
+   "sha256": "dd1a67362260a06a81056054643940cf30894cbda3932c313c14645fa7ef7a0b"
+  },
+  {
+   "name": "ep8.mp3",
+   "bytes": 884781,
+   "sha256": "4acf323aa1a2ef340784b99b53f23553baf84157709c706ec82c3ee5a4e7db6e"
+  },
+  {
+   "name": "ep8_1.jpg",
+   "bytes": 172000,
+   "sha256": "f0be1c3ae8dc0845896f4d155d96fdffee7998cd3abd8adf96461c8f55a0e3fe"
+  },
+  {
+   "name": "ep8_10.jpg",
+   "bytes": 165129,
+   "sha256": "a6ee3c2a579f6349c37ace6504b180327102b965488d06127bf99e9112d2a112"
+  },
+  {
+   "name": "ep8_2.jpg",
+   "bytes": 169247,
+   "sha256": "508bfdef6c2daf99cf9eb7c0f675652e4c6f5a25180f2629fe9fc7e0fc87eb4b"
+  },
+  {
+   "name": "ep8_3.jpg",
+   "bytes": 178904,
+   "sha256": "19c2785b38acf1c970a27975d444984175d45de84f3f30ba577dcee96444ea8f"
+  },
+  {
+   "name": "ep8_4.jpg",
+   "bytes": 180065,
+   "sha256": "065197d5e91dc2725d85859051e312529a18faa7e3325141df90595ae7015384"
+  },
+  {
+   "name": "ep8_5.jpg",
+   "bytes": 175367,
+   "sha256": "6d2f5f87475f68cacf47fd1eb2645929b15942944a18f2bdaaab79aa3ba37325"
+  },
+  {
+   "name": "ep8_6.jpg",
+   "bytes": 177460,
+   "sha256": "f4938afd9b4a801b1b454a7cf963ef3696fd5d1da3b2aa8ab4295bfb52f7fbdb"
+  },
+  {
+   "name": "ep8_7.jpg",
+   "bytes": 183669,
+   "sha256": "971b1bfdcb0bd0bb5fe6c0f5d6f48adafac5ba19191d9fe45d8089cb178b900a"
+  },
+  {
+   "name": "ep8_8.jpg",
+   "bytes": 167384,
+   "sha256": "5f626e0b966caacab57af2a35586c241e5aa5903c2c9905a1b3cea89f30b18ab"
+  },
+  {
+   "name": "ep8_9.jpg",
+   "bytes": 177641,
+   "sha256": "a1ed04e6d4789337b6a4552ed442b8279450483bfce5b7d547be486bf959d850"
+  }
+ ],
+ "zipBytes": 20853748,
+ "zipSha256": "e25ee82cb7975de66ab19e2e77278554b4213e3093b70f1fe1d5eaa92b3f3747"
+}
